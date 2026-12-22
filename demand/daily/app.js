@@ -20,7 +20,21 @@
   }
 
   function fmtTime(post) {
-    return post.posted_label || post.posted_utc || post.last_active_label || "时间未知";
+    var posted = post.posted_label || formatUtc(post.posted_utc) || "";
+    var active = post.last_active_label || formatUtc(post.last_active_utc) || "";
+    if (posted && active && active !== posted) {
+      return "发帖 " + posted + " · 最近活跃 " + active;
+    }
+    return posted || active || "时间未知";
+  }
+
+  function formatUtc(value) {
+    if (!value) return "";
+    var d = new Date(value);
+    if (isNaN(d.getTime())) return value;
+    var pad = function (n) { return String(n).padStart(2, "0"); };
+    return d.getUTCFullYear() + "-" + pad(d.getUTCMonth() + 1) + "-" + pad(d.getUTCDate()) +
+      " " + pad(d.getUTCHours()) + ":" + pad(d.getUTCMinutes()) + " UTC";
   }
 
   function copyText(text, btn) {
@@ -49,9 +63,9 @@
     document.body.removeChild(ta);
   }
 
-  function renderPosts(posts, kind) {
+  function renderPosts(posts, kind, emptyText) {
     if (!posts || !posts.length) {
-      return '<div class="empty">这一天没有匹配的帖子。</div>';
+      return '<div class="empty">' + esc(emptyText || "这一天没有匹配的帖子。") + "</div>";
     }
     return posts.map(function (post) {
       var kws = (post.keywords || []).map(function (k) {
@@ -74,7 +88,7 @@
         '<article class="card">' +
           '<div class="card-top">' +
             '<span class="badge ' + sourceClass + '">' + esc(post.source_label || "") + "</span>" +
-            '<span class="badge kind">' + esc(post.demand_type || "需求") + "</span>" +
+            '<span class="badge kind">匹配原因：' + esc(post.demand_type || "需求") + "</span>" +
             kws +
           "</div>" +
           '<a class="title" href="' + esc(post.url || "#") + '" target="_blank" rel="noopener">' + esc(post.title || "") + "</a>" +
@@ -118,7 +132,11 @@
     redditCount.textContent = redditPosts.length + " 帖";
     steamCount.textContent = steamPosts.length + " 帖";
 
-    var html = renderPosts(redditPosts, "reddit");
+    var html = renderPosts(
+      redditPosts,
+      "reddit",
+      fallback ? "当日实时 Reddit 无命中。" : "这一天没有匹配的帖子。"
+    );
     if ((!redditPosts.length) && fallback) {
       html +=
         '<div class="fallback"><h3>最近可用历史快照 · ' + esc(fallback.date || "") + "</h3>" +
