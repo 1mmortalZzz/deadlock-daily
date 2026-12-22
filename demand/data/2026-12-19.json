@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-22T03:05:01Z",
+  "timezone_note": "日期筛选按日报日期；帖内时间保留原始来源时区或 UTC。",
+  "subreddits": [
+    "r/DeadlockTheGame",
+    "r/DeadlockGame",
+    "r/okbuddylash"
+  ],
+  "notes": [],
+  "sources": {
+    "reddit": {
+      "DeadlockTheGame": {
+        "status": "historical_snapshot",
+        "origin": "reddit_raw_2026-12-19.json",
+        "note": "仓库内 r/DeadlockTheGame 热帖标题快照，仅标题匹配。"
+      },
+      "DeadlockGame": {
+        "status": "unavailable",
+        "note": "仓库无 r/DeadlockGame 历史快照，且本次未能公开抓取。"
+      },
+      "okbuddylash": {
+        "status": "unavailable",
+        "note": "仓库无 r/okbuddylash 历史快照，且本次未能公开抓取。"
+      }
+    },
+    "steam": {
+      "status": "extracted_from_old_report",
+      "origin": "deadlock_report_2026-12-19.html",
+      "note": "从旧日报 Steam 讨论卡片提取，并按数据/战绩工具需求重新筛选。字段可能不全。"
+    }
+  },
+  "reddit": {
+    "label": "Reddit 数据需求",
+    "posts": []
+  },
+  "steam": {
+    "label": "Steam 综合讨论",
+    "forum_url": "https://steamcommunity.com/app/1422450/discussions/",
+    "posts": [
+      {
+        "id": "743820496266764240",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Deadlock Player Tracker and ratings DLfrenemies.app",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/743820496266764240/",
+        "author": "Kirkland Fancy Salted Mixed Nuts",
+        "replies": 0,
+        "posted_label": "18 December, 2026 @ 11:22:58 am PST",
+        "posted_utc": null,
+        "snippet": "",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-12-19.html 提取，字段可能不全。",
+        "report_date": "2026-12-19",
+        "demand_type": "数据/战绩工具需求 · 竞品提及",
+        "keywords": [
+          "dlfrenemies",
+          "player tracker"
+        ],
+        "suggested_reply": "If you're looking for a tracker rather than building one, PogPog already covers match history and hero/item stats in the browser: https://lock.pogpog.gg — no login wall for a basic lookup."
+      }
+    ]
+  }
+}

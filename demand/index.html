@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deadlock相关每日工作</title>
+  <meta name="description" content="Deadlock相关每日工作：数据需求帖与 UGC 搬运量。">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    window.scrollTo(0, 0);
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <p class="kicker">内部工作台</p>
+    <h1>Deadlock相关每日工作</h1>
+    <p class="lead">两个日常入口。上面看 Reddit / Steam 里和数据工具相关的帖子，下面看 PogPog UGC 搬运量。旧的每日热点报告仍保留在站点根目录，确认新页面之前不会替换。</p>
+
+    <div class="hub-grid">
+      <a class="hub-card" href="daily/">
+        <span class="tag">分支一</span>
+        <h2>数据需求帖</h2>
+        <p>r/DeadlockTheGame、r/DeadlockGame、r/okbuddylash 的数据 / 战绩 / tracker 需求，以及 Steam 综合讨论里可复制的回复草稿。</p>
+        <span class="go">进入需求帖 →</span>
+      </a>
+      <a class="hub-card" href="repost/">
+        <span class="tag">分支二</span>
+        <h2>PogPog UGC 搬运量</h2>
+        <p>沿用现有 ugc/ 页面和 data.json。搬运统计的数据流不变，返回链接回到本页。</p>
+        <span class="go">进入搬运量 →</span>
+      </a>
+    </div>
+
+    <p class="footer">Deadlock相关每日工作 · 需求帖数据在 demand/data/ · UGC 数据仍由 ugc/data.json 更新</p>
+  </main>
+  <script>
+    window.addEventListener("pageshow", function () { window.scrollTo(0, 0); });
+  </script>
+</body>
+</html>

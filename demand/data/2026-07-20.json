@@ -1,0 +1,42 @@
+{
+  "date": "2026-07-20",
+  "generated_at": "2026-12-22T03:05:03Z",
+  "timezone_note": "日期筛选按日报日期；帖内时间保留原始来源时区或 UTC。",
+  "subreddits": [
+    "r/DeadlockTheGame",
+    "r/DeadlockGame",
+    "r/okbuddylash"
+  ],
+  "notes": [],
+  "sources": {
+    "reddit": {
+      "DeadlockTheGame": {
+        "status": "historical_snapshot",
+        "origin": "reddit_raw_2026-07-20.json",
+        "note": "仓库内 r/DeadlockTheGame 热帖标题快照，仅标题匹配。"
+      },
+      "DeadlockGame": {
+        "status": "unavailable",
+        "note": "仓库无 r/DeadlockGame 历史快照，且本次未能公开抓取。"
+      },
+      "okbuddylash": {
+        "status": "unavailable",
+        "note": "仓库无 r/okbuddylash 历史快照，且本次未能公开抓取。"
+      }
+    },
+    "steam": {
+      "status": "extracted_from_old_report",
+      "origin": "deadlock_report_2026-07-20.html",
+      "note": "旧日报已检查，当日无符合数据工具需求的 Steam 帖。"
+    }
+  },
+  "reddit": {
+    "label": "Reddit 数据需求",
+    "posts": []
+  },
+  "steam": {
+    "label": "Steam 综合讨论",
+    "forum_url": "https://steamcommunity.com/app/1422450/discussions/",
+    "posts": []
+  }
+}

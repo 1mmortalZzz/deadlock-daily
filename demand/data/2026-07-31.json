@@ -1,0 +1,64 @@
+{
+  "date": "2026-07-31",
+  "generated_at": "2026-12-22T03:05:03Z",
+  "timezone_note": "日期筛选按日报日期；帖内时间保留原始来源时区或 UTC。",
+  "subreddits": [
+    "r/DeadlockTheGame",
+    "r/DeadlockGame",
+    "r/okbuddylash"
+  ],
+  "notes": [],
+  "sources": {
+    "reddit": {
+      "DeadlockTheGame": {
+        "status": "historical_snapshot",
+        "origin": "reddit_raw_2026-07-31.json",
+        "note": "仓库内 r/DeadlockTheGame 热帖标题快照，仅标题匹配。"
+      },
+      "DeadlockGame": {
+        "status": "unavailable",
+        "note": "仓库无 r/DeadlockGame 历史快照，且本次未能公开抓取。"
+      },
+      "okbuddylash": {
+        "status": "unavailable",
+        "note": "仓库无 r/okbuddylash 历史快照，且本次未能公开抓取。"
+      }
+    },
+    "steam": {
+      "status": "extracted_from_old_report",
+      "origin": "deadlock_report_2026-07-31.html",
+      "note": "旧日报已检查，当日无符合数据工具需求的 Steam 帖。"
+    }
+  },
+  "reddit": {
+    "label": "Reddit 数据需求",
+    "posts": [
+      {
+        "id": "1vb6goe",
+        "source": "reddit",
+        "subreddit": "DeadlockTheGame",
+        "source_label": "r/DeadlockTheGame",
+        "title": "When viewing Match History, the MVP and Key Player badges should appear",
+        "url": "https://www.reddit.com/r/DeadlockTheGame/comments/1vb6goe/when_viewing_match_history_the_mvp_and_key_player/",
+        "author": "/u/Kardiiacc",
+        "score": 21,
+        "num_comments": 3,
+        "posted_utc": "2026-07-30T21:12:53Z",
+        "snippet": "",
+        "demand_type": "数据/战绩工具需求",
+        "keywords": [
+          "match history"
+        ],
+        "data_origin": "reddit_raw_snapshot",
+        "incomplete": true,
+        "incomplete_note": "来自当日 r/DeadlockTheGame 热帖标题快照，无正文。",
+        "suggested_reply": "The in-game history is pretty thin once a match drops off the list. If you still have the match ID from the post-game screen, you can pull KDA, souls, and the item timeline from that instead of relying on the short list."
+      }
+    ]
+  },
+  "steam": {
+    "label": "Steam 综合讨论",
+    "forum_url": "https://steamcommunity.com/app/1422450/discussions/",
+    "posts": []
+  }
+}

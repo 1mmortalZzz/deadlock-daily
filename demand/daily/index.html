@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数据需求帖 · Deadlock相关每日工作</title>
+  <meta name="description" content="Deadlock Reddit 与 Steam 数据需求帖日报。">
+  <link rel="stylesheet" href="../styles.css">
+  <script>
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    window.scrollTo(0, 0);
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="../">← 返回 Deadlock相关每日工作</a>
+    <p class="kicker">分支一</p>
+    <h1>数据需求帖</h1>
+    <p class="lead">只保留两个板块：Reddit 数据 / tracker 需求，以及 Steam 综合讨论。刷新后回到顶部。Reddit 回复不含品牌名和链接。</p>
+
+    <div class="toolbar">
+      <label for="dateSelect">日期筛选</label>
+      <select id="dateSelect" aria-label="日期筛选"></select>
+      <button class="btn" type="button" id="prevDay">上一天</button>
+      <button class="btn" type="button" id="nextDay">下一天</button>
+    </div>
+    <div class="meta" id="metaRow"></div>
+    <div class="note" id="noteBox" hidden></div>
+
+    <section class="section" id="redditSection">
+      <div class="section-head">
+        <h2>Reddit 数据需求</h2>
+        <span class="count" id="redditCount"></span>
+      </div>
+      <p class="lead" style="margin-bottom:12px">来源：r/DeadlockTheGame、r/DeadlockGame、r/okbuddylash。帖子标题保持原文。</p>
+      <div id="redditList"></div>
+    </section>
+
+    <section class="section" id="steamSection">
+      <div class="section-head">
+        <h2>Steam 综合讨论</h2>
+        <span class="count" id="steamCount"></span>
+      </div>
+      <p class="lead" style="margin-bottom:12px">来源：<a href="https://steamcommunity.com/app/1422450/discussions/" target="_blank" rel="noopener">Deadlock 综合讨论</a>。回复可直接复制。</p>
+      <div id="steamList"></div>
+    </section>
+
+    <p class="footer">数据格式见 demand/README.md。新增一天时写入 data/YYYY-MM-DD.json 并更新 data/index.json 即可。</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

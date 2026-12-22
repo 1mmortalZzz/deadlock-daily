@@ -1,0 +1,237 @@
+{
+  "date": "2026-10-18",
+  "generated_at": "2026-12-22T03:05:02Z",
+  "timezone_note": "日期筛选按日报日期；帖内时间保留原始来源时区或 UTC。",
+  "subreddits": [
+    "r/DeadlockTheGame",
+    "r/DeadlockGame",
+    "r/okbuddylash"
+  ],
+  "notes": [],
+  "sources": {
+    "reddit": {
+      "DeadlockTheGame": {
+        "status": "historical_snapshot",
+        "origin": "reddit_raw_2026-10-18.json",
+        "note": "仓库内 r/DeadlockTheGame 热帖标题快照，仅标题匹配。"
+      },
+      "DeadlockGame": {
+        "status": "unavailable",
+        "note": "仓库无 r/DeadlockGame 历史快照，且本次未能公开抓取。"
+      },
+      "okbuddylash": {
+        "status": "unavailable",
+        "note": "仓库无 r/okbuddylash 历史快照，且本次未能公开抓取。"
+      }
+    },
+    "steam": {
+      "status": "extracted_from_old_report",
+      "origin": "deadlock_report_2026-10-18.html",
+      "note": "从旧日报 Steam 讨论卡片提取，并按数据/战绩工具需求重新筛选。字段可能不全。"
+    }
+  },
+  "reddit": {
+    "label": "Reddit 数据需求",
+    "posts": []
+  },
+  "steam": {
+    "label": "Steam 综合讨论",
+    "forum_url": "https://steamcommunity.com/app/1422450/discussions/",
+    "posts": [
+      {
+        "id": "564796840407509421",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "vote is rigged",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/564796840407509421/",
+        "author": "bombthezoms",
+        "replies": 53,
+        "posted_label": "10-17 05:03",
+        "posted_utc": null,
+        "snippet": "I remember this whole 'the votes are definetely rigged guys' song and dance from the last update too, even though the release order was perfectly in tune with the community polls. Peoples love a harmless conspiracy. EDIT: https:// statlocker .gg/cns-sweep/predict?tab=community See the statlocker community poll. The only difference between the community predicitions and the actual release order was the swapped posit",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-10-18.html 提取，字段可能不全。",
+        "report_date": "2026-10-18",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "564796840407607836",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Standard Matches Not Showing in Match History",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/564796840407607836/",
+        "author": "mixavier",
+        "replies": 0,
+        "posted_label": "—",
+        "posted_utc": null,
+        "snippet": "Anyone else having this problem/know a fix?",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-10-18.html 提取，字段可能不全。",
+        "report_date": "2026-10-18",
+        "demand_type": "数据/战绩工具需求",
+        "keywords": [
+          "match history"
+        ],
+        "suggested_reply": "Yeah the in-game history drops matches way too easily. If you still have the match ID, PogPog keeps the full game: https://lock.pogpog.gg — KDA, damage, souls, items. Free, no extra client."
+      },
+      {
+        "id": "564796840407608175",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Is it Possible to get my MMR reset?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/564796840407608175/",
+        "author": "Cocaine Eagle",
+        "replies": 2,
+        "posted_label": "—",
+        "posted_utc": null,
+        "snippet": "There are some games I happen to win, but it's because the rest of my team is completely hauling ass for us. There is not a single win in my match history where it's *because* of me. I'm not at 71-95, which means I've gone 50-86 since returning. It's show up to lane, get dumpstered, try to farm, get jumped while trying to farm, sometimes the rest of the team is able to do well enough where i can contribute in sma",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-10-18.html 提取，字段可能不全。",
+        "report_date": "2026-10-18",
+        "demand_type": "数据/战绩工具需求",
+        "keywords": [
+          "match history"
+        ],
+        "suggested_reply": "Yeah the in-game history drops matches way too easily. If you still have the match ID, PogPog keeps the full game: https://lock.pogpog.gg — KDA, damage, souls, items. Free, no extra client."
+      },
+      {
+        "id": "564796840407520286",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "How Violet won?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/564796840407520286/",
+        "author": "Lord Steeldeath",
+        "replies": 6,
+        "posted_label": "10-17 07:26",
+        "posted_utc": null,
+        "snippet": "https:// statlocker .gg/cns-sweep/predict?tab=community Statlocker 's community poll had Violet releasing before Harrow. You should not be that suprised it panned out that way.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-10-18.html 提取，字段可能不全。",
+        "report_date": "2026-10-18",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "581684470096186250",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "why does graves exist as a character?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/581684470096186250/",
+        "author": "Ricochet",
+        "replies": 13,
+        "posted_label": "10-08 15:57",
+        "posted_utc": null,
+        "snippet": "She hasn't been particularly good at high rank for quite some time. You can have a look at her win rate history on Tracklock , including by rank. You'll notice that she is heavily boosted by high win rates in low rank lobbies. At higher ranks, she is a below average hero.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-10-18.html 提取，字段可能不全。",
+        "report_date": "2026-10-18",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "tracklock"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "581681621355489982",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Victor",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/581681621355489982/",
+        "author": "Geo",
+        "replies": 16,
+        "posted_label": "09-09 02:45",
+        "posted_utc": null,
+        "snippet": "For example, since you worship the almighty pros and streamers so much, here's Victor's win rate across the top stat trackers (Eternus, except where noted): Statlocker - 52% Tracklock - 52.74% Deadlock API - 52.2% Deadlock Labs - 52.6% Blitz - 54.7% (general win rate) Deadlock Tracker - 63.6% (overall patch win rate 55.6%) MetaBot - 56.53% (general win rate) It's certainly a good thing you're not part of the balanc",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-10-18.html 提取，字段可能不全。",
+        "report_date": "2026-10-18",
+        "demand_type": "数据/战绩工具需求 · 竞品提及",
+        "keywords": [
+          "statlocker",
+          "tracklock",
+          "deadlock api",
+          "deadlock labs",
+          "deadlock tracker",
+          "stat tracker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "564796840407554667",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Your matchmaking is pure cancer Valve",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/564796840407554667/",
+        "author": "Fei",
+        "replies": 18,
+        "posted_label": "—",
+        "posted_utc": null,
+        "snippet": "You may respond when you don't have 20+ deaths per match. Come on, man lmao https:// statlocker .gg/profile/77393765/matches?mode=all",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-10-18.html 提取，字段可能不全。",
+        "report_date": "2026-10-18",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "581684714276083276",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Having trouble enjoying the skill curve",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/581684714276083276/",
+        "author": "Haine",
+        "replies": 2,
+        "posted_label": "10-12 00:50",
+        "posted_utc": null,
+        "snippet": "As long as you are learning and making a conscious effort as you go, you should just naturally get better at it. I would say try to do some research on websites like tracklock and others to see what people and high elo players are building, how they are pathing their items and getting to the breakpoints and try applying it in your games.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-10-18.html 提取，字段可能不全。",
+        "report_date": "2026-10-18",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "tracklock"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "581683497192843324",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Cheat check",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/581683497192843324/",
+        "author": "Awesomeguy9510",
+        "replies": 0,
+        "posted_label": "09-28 09:26",
+        "posted_utc": null,
+        "snippet": "108189819 ID the graves. she it alot of odd parries, early game was just an idiot, hit perfect getaways, and got real quiet when the ven posted a tracklock link",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-10-18.html 提取，字段可能不全。",
+        "report_date": "2026-10-18",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "tracklock"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      }
+    ]
+  }
+}

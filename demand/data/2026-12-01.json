@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-22T03:05:01Z",
+  "timezone_note": "日期筛选按日报日期；帖内时间保留原始来源时区或 UTC。",
+  "subreddits": [
+    "r/DeadlockTheGame",
+    "r/DeadlockGame",
+    "r/okbuddylash"
+  ],
+  "notes": [],
+  "sources": {
+    "reddit": {
+      "DeadlockTheGame": {
+        "status": "historical_snapshot",
+        "origin": "reddit_raw_2026-12-01.json",
+        "note": "仓库内 r/DeadlockTheGame 热帖标题快照，仅标题匹配。"
+      },
+      "DeadlockGame": {
+        "status": "unavailable",
+        "note": "仓库无 r/DeadlockGame 历史快照，且本次未能公开抓取。"
+      },
+      "okbuddylash": {
+        "status": "unavailable",
+        "note": "仓库无 r/okbuddylash 历史快照，且本次未能公开抓取。"
+      }
+    },
+    "steam": {
+      "status": "extracted_from_old_report",
+      "origin": "deadlock_report_2026-12-01.html",
+      "note": "从旧日报 Steam 讨论卡片提取，并按数据/战绩工具需求重新筛选。字段可能不全。"
+    }
+  },
+  "reddit": {
+    "label": "Reddit 数据需求",
+    "posts": [
+      {
+        "id": "1y9l20p",
+        "source": "reddit",
+        "subreddit": "DeadlockTheGame",
+        "source_label": "r/DeadlockTheGame",
+        "title": "Items and deadlock api",
+        "url": "https://www.reddit.com/r/DeadlockTheGame/comments/1y9l20p/items_and_deadlock_api/",
+        "author": "/u/DeliciousSwitch6443",
+        "score": 2,
+        "num_comments": 0,
+        "posted_utc": "2026-11-30T21:52:28Z",
+        "snippet": "",
+        "demand_type": "数据/战绩工具需求 · 竞品提及",
+        "keywords": [
+          "deadlock api"
+        ],
+        "data_origin": "reddit_raw_snapshot",
+        "incomplete": true,
+        "incomplete_note": "来自当日 r/DeadlockTheGame 热帖标题快照，无正文。",
+        "suggested_reply": "Valve still keeps the public match API pretty locked down, so most tools only see games that got uploaded. If you need a specific match, the ID from the client is the piece that actually matters."
+      }
+    ]
+  },
+  "steam": {
+    "label": "Steam 综合讨论",
+    "forum_url": "https://steamcommunity.com/app/1422450/discussions/",
+    "posts": [
+      {
+        "id": "567052724594556869",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Can mods like Deadworks or the Deadlock API program get you banned?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/567052724594556869/",
+        "author": "jarromie",
+        "replies": 2,
+        "posted_label": "30 November, 2026 @ 10:33:25 am PST",
+        "posted_utc": null,
+        "snippet": "",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-12-01.html 提取，字段可能不全。",
+        "report_date": "2026-12-01",
+        "demand_type": "数据/战绩工具需求 · 竞品提及",
+        "keywords": [
+          "deadlock api"
+        ],
+        "suggested_reply": "If you're looking for a tracker rather than building one, PogPog already covers match history and hero/item stats in the browser: https://lock.pogpog.gg — no login wall for a basic lookup."
+      }
+    ]
+  }
+}
