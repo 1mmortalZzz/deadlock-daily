@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:25:24Z",
+  "timezone_note": "日期筛选按日报日期；帖内时间保留原始来源时区或 UTC。",
+  "subreddits": [
+    "r/DeadlockTheGame",
+    "r/DeadlockGame",
+    "r/okbuddylash"
+  ],
+  "notes": [
+    "Reddit 公开抓取失败（JSON/RSS 403 或 404，arctic-shift 与 pullpush 亦不可用）。未编造帖子。请用日期筛选查看最近一次真实历史快照。",
+    "r/DeadlockTheGame 公开抓取失败（HTTP 403）",
+    "r/DeadlockGame 公开抓取失败（HTTP 403）",
+    "r/okbuddylash 公开抓取失败（HTTP 403）",
+    "arctic-shift HTTP 500",
+    "pullpush HTTP 403"
+  ],
+  "sources": {
+    "reddit": {
+      "DeadlockTheGame": {
+        "status": "missing",
+        "note": "当日无 reddit_raw 快照。"
+      },
+      "DeadlockGame": {
+        "status": "unavailable",
+        "note": "仓库无 r/DeadlockGame 历史快照，且本次未能公开抓取。"
+      },
+      "okbuddylash": {
+        "status": "unavailable",
+        "note": "仓库无 r/okbuddylash 历史快照，且本次未能公开抓取。"
+      }
+    },
+    "steam": {
+      "status": "live_steam_scan",
+      "scanned_topics": 225,
+      "unique_topics": 251,
+      "note": "2026-12-22 公开抓取 Steam Deadlock 综合讨论列表与关键词搜索。"
+    },
+    "reddit_live": {
+      "ok": false,
+      "notes": [
+        "r/DeadlockTheGame 公开抓取失败（HTTP 403）",
+        "r/DeadlockGame 公开抓取失败（HTTP 403）",
+        "r/okbuddylash 公开抓取失败（HTTP 403）",
+        "arctic-shift HTTP 500",
+        "pullpush HTTP 403"
+      ]
+    }
+  },
+  "reddit": {
+    "label": "Reddit 数据需求",
+    "posts": [],
+    "fallback": {
+      "date": "2026-12-14",
+      "posts": [
+        {
+          "id": "1ykjibx",
+          "source": "reddit",
+          "subreddit": "DeadlockTheGame",
+          "source_label": "r/DeadlockTheGame",
+          "title": "In game stats bugged?",
+          "url": "https://www.reddit.com/r/DeadlockTheGame/comments/1ykjibx/in_game_stats_bugged/",
+          "author": "/u/Andr3iN",
+          "score": 2,
+          "num_comments": 3,
+          "posted_utc": "2026-12-14T10:11:29Z",
+          "snippet": "",
+          "demand_type": "数据/战绩工具需求",
+          "keywords": [
+            "in game stats"
+          ],
+          "data_origin": "reddit_raw_snapshot",
+          "incomplete": true,
+          "incomplete_note": "来自当日 r/DeadlockTheGame 热帖标题快照，无正文。",
+          "suggested_reply": "In-game stats skip a lot of the useful breakdown. If the post-game screen still has the match, the ID is enough to look at damage, souls, and items without guessing from the summary."
+        }
+      ],
+      "note": "实时 Reddit 不可用。下列需求帖来自仓库快照 reddit_raw_2026-12-14.json，不是当天新抓取。"
+    }
+  },
+  "steam": {
+    "label": "Steam 综合讨论",
+    "forum_url": "https://steamcommunity.com/app/1422450/discussions/",
+    "posts": [
+      {
+        "id": "562549882736358393",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "3 cheaters in 1 match",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/562549882736358393/",
+        "author": "Mr. Alf",
+        "replies": 14,
+        "posted_utc": "2026-12-09T02:50:20Z",
+        "posted_label": "December 8, 2026 @ 6:50:20 pm PST",
+        "last_active_utc": "2026-12-21T06:43:31Z",
+        "last_active_label": "December 20, 2026 @ 10:43:31 pm PST",
+        "snippet": "thats just insane lol https://statlocker.gg/profile/51590628/matches/151124907/summary/normal vindicta and wraith are premade cheaters, bebop was solo cheating. Bebop and vindicta has VAC bans (or whatever is \"multiple bans\"), so im not even sure why they're allowed to play thats how good anticheat and report system is, judging by their statlocker they play for quite a while. I know that there is no good anticheat on PC. Actually best anticheat is support that checks reports, looks like they don",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "data_origin": "live_steam_scan",
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "743820496266764240",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Deadlock Player Tracker and ratings DLfrenemies.app",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/743820496266764240/",
+        "author": "Kirkland Fancy Salted Mixed Nuts",
+        "replies": null,
+        "posted_utc": "2026-12-18T19:22:58Z",
+        "posted_label": "December 18, 2026 @ 11:22:58 am PST",
+        "last_active_utc": null,
+        "last_active_label": null,
+        "snippet": "Hey, I am old and forget the names of the people in my games. So I built a tool that helps you track who was in your games, and you can add a comment and such. DLfrenemies.app Let me know if there's anything you'd like to see!",
+        "demand_type": "数据/战绩工具需求 · 竞品提及",
+        "keywords": [
+          "dlfrenemies",
+          "player tracker"
+        ],
+        "data_origin": "live_steam_scan",
+        "suggested_reply": "If you're looking for a tracker rather than building one, PogPog already covers match history and hero/item stats in the browser: https://lock.pogpog.gg — no login wall for a basic lookup."
+      },
+      {
+        "id": "652622418750218203",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "is hero specific ranking still a thing?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/652622418750218203/",
+        "author": "1992 Space Movie",
+        "replies": null,
+        "posted_utc": "2026-12-15T00:51:26Z",
+        "posted_label": "December 14, 2026 @ 4:51:26 pm PST",
+        "last_active_utc": null,
+        "last_active_label": null,
+        "snippet": "kinda disheartening when my carry heroes go 0 15 in a game and checking match history shows that they played support chars to get here and now are constantly losing matches with the carry heroes.",
+        "demand_type": "数据/战绩工具需求",
+        "keywords": [
+          "match history"
+        ],
+        "data_origin": "live_steam_scan",
+        "suggested_reply": "Yeah the in-game history drops matches way too easily. If you still have the match ID, PogPog keeps the full game: https://lock.pogpog.gg — KDA, damage, souls, items. Free, no extra client."
+      }
+    ]
+  }
+}

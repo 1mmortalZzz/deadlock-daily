@@ -1,0 +1,358 @@
+{
+  "date": "2026-08-31",
+  "generated_at": "2026-12-22T03:05:03Z",
+  "timezone_note": "日期筛选按日报日期；帖内时间保留原始来源时区或 UTC。",
+  "subreddits": [
+    "r/DeadlockTheGame",
+    "r/DeadlockGame",
+    "r/okbuddylash"
+  ],
+  "notes": [],
+  "sources": {
+    "reddit": {
+      "DeadlockTheGame": {
+        "status": "historical_snapshot",
+        "origin": "reddit_raw_2026-08-31.json",
+        "note": "仓库内 r/DeadlockTheGame 热帖标题快照，仅标题匹配。"
+      },
+      "DeadlockGame": {
+        "status": "unavailable",
+        "note": "仓库无 r/DeadlockGame 历史快照，且本次未能公开抓取。"
+      },
+      "okbuddylash": {
+        "status": "unavailable",
+        "note": "仓库无 r/okbuddylash 历史快照，且本次未能公开抓取。"
+      }
+    },
+    "steam": {
+      "status": "extracted_from_old_report",
+      "origin": "deadlock_report_2026-08-31.html",
+      "note": "从旧日报 Steam 讨论卡片提取，并按数据/战绩工具需求重新筛选。字段可能不全。"
+    }
+  },
+  "reddit": {
+    "label": "Reddit 数据需求",
+    "posts": []
+  },
+  "steam": {
+    "label": "Steam 综合讨论",
+    "forum_url": "https://steamcommunity.com/app/1422450/discussions/",
+    "posts": [
+      {
+        "id": "582806239606654035",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Is there anything that can auto clip Deadlock?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/582806239606654035/",
+        "author": "duaiduai",
+        "replies": 5,
+        "posted_label": "08-24 14:54",
+        "posted_utc": null,
+        "snippet": "I know there are a bunch of sites/tools for checking stats, match history, builds, etc. but I'm looking for something that can auto clip your gameplay like some of the third - party tools for Valorant. Like if I get a few kills, win a big teamfight or get a sick play, it just saves a clip automatically.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "数据/战绩工具需求",
+        "keywords": [
+          "sites/tools for checking stats, match history"
+        ],
+        "suggested_reply": "Yeah the in-game history drops matches way too easily. If you still have the match ID, PogPog keeps the full game: https://lock.pogpog.gg — KDA, damage, souls, items. Free, no extra client."
+      },
+      {
+        "id": "581680664978659482",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "What hero is good for getting out of low mmr if you only know how to farm and have minimal macro knowledge?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/581680664978659482/",
+        "author": "XTripleJaxX",
+        "replies": 5,
+        "posted_label": "08-29 09:37",
+        "posted_utc": null,
+        "snippet": "https://statlocker.gg/profile/55075871/matches?mode=standard have top 6% souls/min (obviously its low rank so theres farm everywhere) but i dont have any macro skills, what would be a good hero(s) for me to play?",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "581680664978406510",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Anyone knows why the matchmaking feels so bad?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/581680664978406510/",
+        "author": "Cheb",
+        "replies": 23,
+        "posted_label": "08-26 11:53",
+        "posted_utc": null,
+        "snippet": "Matchamking problems stems from what the developers considers balanced Developers vision of balance is different from competitive vision of balanced Statlocker now has made Statlocker App and before the match it can give you an prediction which team will win or lose with % rating and its accurate because the statlocker knows which team has the worst players: >3 W/L Streaks(Why the number 3 because Dota 2 GDPR Data ac",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "418424310691192450",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "The most terrible patch ever made",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/418424310691192450/",
+        "author": "Huìhuì",
+        "replies": 32,
+        "posted_label": "08-18 18:48",
+        "posted_utc": null,
+        "snippet": "Anyways, here's my stats that are forced into 50% winrates by valve: https://imgur.com/a/EQ9HziN 74.3%, 73.1%, 72.8%, 68.9%, 66.7%, 59.1%, 58.0%, 50.0% (lash) https:// statlocker .gg/profile/86210429 insane ragebaiting when there is way to check someone profile in the games lmao. The screenshots are directly from in-game.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "582806239606673696",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "My experience playing Deadlock. Updating the logbook when I can.",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/582806239606673696/",
+        "author": "Sicolf",
+        "replies": 7,
+        "posted_label": "08-24 20:05",
+        "posted_utc": null,
+        "snippet": "The video you shared gives a lot of insight, and it makes sense what you said about how the stats come to be. It's just build up frustration. Mainly because Statlocker for example gets a ton of data from Deadlock's API and through players themselves (by uploading there cache data). Knowing that there is a abundance of data that is being collected (by Valve themselves), why can't they create a working Matchmaking sy",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "If Statlocker/Tracklock is missing games, that's usually the upload gap, not just your account. I use PogPog for the same lookup: https://lock.pogpog.gg — paste the Steam ID and it keeps match history, hero stats, and the per-match breakdown in the browser."
+      },
+      {
+        "id": "582806239606717672",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Being matched against 1 thousand hours accounts in casual is not fair",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/582806239606717672/",
+        "author": "Rem&#39;s pipebomb",
+        "replies": 34,
+        "posted_label": "08-25 06:59",
+        "posted_utc": null,
+        "snippet": "Working on your mental is key to being able to perform in games like this that have a competitive element. There are no smurfs. Just the ammount of games tracklock registers for the mvps in my games says they already have 100 victories. And that site says I have played 7 games total! Matchmaking only tries to match someone in your lane, if you change or they roam, you better pray their match pursues or is better th",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "tracklock"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "581680664978563379",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Rigged MM?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/581680664978563379/",
+        "author": "Shaggladite",
+        "replies": 23,
+        "posted_label": "08-28 05:08",
+        "posted_utc": null,
+        "snippet": "I had 3 victories, next match had a kelvin that quite literally knew the timing of the golden statues in the bridge. I have 20 games, he has 250 that tracklock recorded. I cant even play ranked and was duoing with a friend at initiate 3. The kelvin was sentinel 1! Since there was a Sentinel 2 viper on the other side of the map also facing other 2 initiates, valve tought it was balanced...",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "tracklock"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "581680955258905019",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Will there ever be a newbie matchmaking protection",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/581680955258905019/",
+        "author": "faria",
+        "replies": 0,
+        "posted_label": "08-30 04:17",
+        "posted_utc": null,
+        "snippet": "I took a habit into looking into tracklock , I wont comment on the calculted ranks, however I found something worrying. The mvp in every one of my last 10 games had 3times as many victories as I had games, and yhat is considering how bad tracklock is at recording games, often there is also someone else in the other team with the number of victories nearing one hundred.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "tracklock"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "765184781366574817",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Any way to bind a jump that doesnt consume stamina?",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/765184781366574817/",
+        "author": "moss",
+        "replies": 34,
+        "posted_label": "02-16 17:03",
+        "posted_utc": null,
+        "snippet": "Ranked is quite annoying rn. Thats according to the recent tab in statlocker atleast. If you ignored the win/lose you would assume im winning every game but just not it my randoms can never keep up.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "582806523877551177",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Yoshi is a God of mm",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/582806523877551177/",
+        "author": "Shaggladite",
+        "replies": 11,
+        "posted_label": "08-26 01:34",
+        "posted_utc": null,
+        "snippet": "I decide to look on tracklock . I played 30 games so far. The mvp and second place on the last 10 was someome with more than 100 victories. Some of them already have ranks and they are never below sentinel.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "tracklock"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "582804934666366538",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Deadlock players will claim it's significantly more MOBA than (hero) shooter",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/582804934666366538/",
+        "author": "i have 2027 vision fear me",
+        "replies": 26,
+        "posted_label": "08-10 02:49",
+        "posted_utc": null,
+        "snippet": "It is not a traditional MOBA, it's a (hero) shooter MOBA and that's what it is. And don't worry, we've got chatgpt build guides like tracklock .gg with it's braindead \"x% pickrate, y% winrate\" for numbskulls to follow. Because taking 2 hours of your day to just read items and abilities is too much.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "tracklock"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "581680664978574932",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Loading time",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/581680664978574932/",
+        "author": "The Average Irishman",
+        "replies": 3,
+        "posted_label": "08-28 08:47",
+        "posted_utc": null,
+        "snippet": "Characters with really high pickrates mean you're competing with more people to play a specific set of characters for the same pool of players that aren't playing those characters. Looking at Statlocker , Lash has a 54.4% pickrate, which means that many matches have a Lash in them. Bebop is at 52.8%, Infernus at 49.6%, so a person with only those 3 heroes selected will have the longest possible queue time.",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "582804934666226594",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Good Game, Terrible Matchmaking, Absurd Ranked Requirement",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/582804934666226594/",
+        "author": "illizard",
+        "replies": 40,
+        "posted_label": "08-08 07:02",
+        "posted_utc": null,
+        "snippet": "Learning more about a character is more than just loading up the tracklock build at the top and deciding you don't know anything and are terrible if it doesn't work out. You go look at another build, grow your knowledge of why you would build those items on that character (ex: Why does wraith not build mystic shot despite being gun and spirit?",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "tracklock"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      },
+      {
+        "id": "582806239606735418",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Kicking back to lobby",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/582806239606735418/",
+        "author": "Derek317",
+        "replies": 2,
+        "posted_label": "08-25 14:28",
+        "posted_utc": null,
+        "snippet": "fyi, i do launched statlocker campanion for auto uploading my matches",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "If Statlocker/Tracklock is missing games, that's usually the upload gap, not just your account. I use PogPog for the same lookup: https://lock.pogpog.gg — paste the Steam ID and it keeps match history, hero stats, and the per-match breakdown in the browser."
+      },
+      {
+        "id": "418424310691052098",
+        "source": "steam",
+        "source_label": "Steam 综合讨论",
+        "title": "Matchmaking",
+        "url": "https://steamcommunity.com/app/1422450/discussions/0/418424310691052098/",
+        "author": "bing bing bang",
+        "replies": 9,
+        "posted_label": "08-17 04:53",
+        "posted_utc": null,
+        "snippet": "Its even funnier because im supposed to play with people on my rank but apparently that only applies to the enemy team ranked in oracle is so ♥♥♥♥♥♥♥ bad ppl just don't know what to do just push blue, steal troopers to carry and complain, and they will never rank down because the system is win loss and have ♥♥♥♥ ton of protection i had a yamato going like 2 16 i looked at their statlocker EVERY GAME they feed and h",
+        "data_origin": "extracted_from_old_report",
+        "incomplete": true,
+        "incomplete_note": "从旧日报 deadlock_report_2026-08-31.html 提取，字段可能不全。",
+        "report_date": "2026-08-31",
+        "demand_type": "竞品提及",
+        "keywords": [
+          "statlocker"
+        ],
+        "suggested_reply": "People usually check this on a stats site rather than guessing from one match. I use PogPog for the same lookup: https://lock.pogpog.gg — match history and hero winrates in the browser, free to open."
+      }
+    ]
+  }
+}

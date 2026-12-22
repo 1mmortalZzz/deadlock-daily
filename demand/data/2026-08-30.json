@@ -1,0 +1,64 @@
+{
+  "date": "2026-08-30",
+  "generated_at": "2026-12-22T03:05:03Z",
+  "timezone_note": "日期筛选按日报日期；帖内时间保留原始来源时区或 UTC。",
+  "subreddits": [
+    "r/DeadlockTheGame",
+    "r/DeadlockGame",
+    "r/okbuddylash"
+  ],
+  "notes": [],
+  "sources": {
+    "reddit": {
+      "DeadlockTheGame": {
+        "status": "historical_snapshot",
+        "origin": "reddit_raw_2026-08-30.json",
+        "note": "仓库内 r/DeadlockTheGame 热帖标题快照，仅标题匹配。"
+      },
+      "DeadlockGame": {
+        "status": "unavailable",
+        "note": "仓库无 r/DeadlockGame 历史快照，且本次未能公开抓取。"
+      },
+      "okbuddylash": {
+        "status": "unavailable",
+        "note": "仓库无 r/okbuddylash 历史快照，且本次未能公开抓取。"
+      }
+    },
+    "steam": {
+      "status": "extracted_from_old_report",
+      "origin": "deadlock_report_2026-08-30.html",
+      "note": "旧日报已检查，当日无符合数据工具需求的 Steam 帖。"
+    }
+  },
+  "reddit": {
+    "label": "Reddit 数据需求",
+    "posts": [
+      {
+        "id": "1w1gqs1",
+        "source": "reddit",
+        "subreddit": "DeadlockTheGame",
+        "source_label": "r/DeadlockTheGame",
+        "title": "Got tired of computing my win rates, so I made a mod for it",
+        "url": "https://www.reddit.com/r/DeadlockTheGame/comments/1w1gqs1/got_tired_of_computing_my_win_rates_so_i_made_a/",
+        "author": "/u/iamearlsweatshirt",
+        "score": 327,
+        "num_comments": 25,
+        "posted_utc": "2026-08-29T08:16:59Z",
+        "snippet": "",
+        "demand_type": "数据/战绩工具需求",
+        "keywords": [
+          "made a mod for it"
+        ],
+        "data_origin": "reddit_raw_snapshot",
+        "incomplete": true,
+        "incomplete_note": "来自当日 r/DeadlockTheGame 热帖标题快照，无正文。",
+        "suggested_reply": "If you're trying to check what actually happened in a game, the match ID from the client is the useful part. The default history view drops a lot of the detail after a bit."
+      }
+    ]
+  },
+  "steam": {
+    "label": "Steam 综合讨论",
+    "forum_url": "https://steamcommunity.com/app/1422450/discussions/",
+    "posts": []
+  }
+}
